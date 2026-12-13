@@ -1,0 +1,126 @@
+[
+  {
+    "id": "zenith-notes",
+    "name": "Zenith Notes",
+    "packageName": "io.zenithlabs.notes",
+    "category": "Productivity",
+    "summary": "Offline-first markdown workspace with daily task planning and instant sync.",
+    "description": "Zenith Notes brings structured markdown writing, daily checklists, and project boards into a fast, zero-distraction mobile workspace. Organize meeting notes, tag action items, and export clean PDFs without cloud lock-in.",
+    "whatsNew": "Added nested task checklists, faster search indexing, and Material You adaptive icons.",
+    "version": "2.4.1",
+    "sizeLabel": "14.6 MB",
+    "iconUrl": "/src/assets/images/icon_note_flow_1797173585256.jpg",
+    "screenshots": [
+      "/src/assets/images/screen_app_workspace_1797173585023.jpg",
+      "/src/assets/images/hero_store_showcase_1797173585258.jpg"
+    ],
+    "downloadType": "webapp",
+    "apkUrl": "",
+    "webAppUrl": "",
+    "githubRepo": "",
+    "developerName": "Zenith Labs",
+    "developerHandle": "zenithlabs",
+    "developerAvatar": "",
+    "developerVerified": true,
+    "installCount": 48200,
+    "ratingAvg": 4.9,
+    "ratingCount": 3,
+    "reviews": [
+      {
+        "id": "rev-1",
+        "author": "Rafiul Islam",
+        "rating": 5,
+        "comment": "Super clean checklist flow and zero lag even with hundreds of notes.",
+        "createdAt": "2026-11-28T10:15:00.000Z"
+      },
+      {
+        "id": "rev-2",
+        "author": "Nadia Chowdhury",
+        "rating": 5,
+        "comment": "My daily go-to for sprint planning and quick markdown drafts.",
+        "createdAt": "2026-12-03T14:30:00.000Z"
+      }
+    ],
+    "featured": true,
+    "publishedAt": "2026-10-15T09:00:00.000Z",
+    "updatedAt": "2026-12-05T11:20:00.000Z"
+  },
+  {
+    "id": "photograde-studio",
+    "name": "PhotoGrade Studio",
+    "packageName": "com.prismworks.photograde",
+    "category": "Media",
+    "summary": "Precision RAW color grading, RGB curves, and film emulation on mobile.",
+    "description": "PhotoGrade Studio delivers desktop-class color wheels, Lift/Gamma/Gain controls, and real-time RGB histograms in a tactile dark interface. Import RAW photos, dial in tonal balance, and batch-export presets.",
+    "whatsNew": "Introduced 16-bit LUT export and smoother touch-drag curve nodes.",
+    "version": "3.1.0",
+    "sizeLabel": "32.8 MB",
+    "iconUrl": "/src/assets/images/icon_pixel_forge_1797173584849.jpg",
+    "screenshots": [
+      "/src/assets/images/screen_app_editor_1797173586836.jpg",
+      "/src/assets/images/hero_store_showcase_1797173585258.jpg"
+    ],
+    "downloadType": "webapp",
+    "apkUrl": "",
+    "webAppUrl": "",
+    "githubRepo": "",
+    "developerName": "PrismWorks",
+    "developerHandle": "prismworks",
+    "developerAvatar": "",
+    "developerVerified": true,
+    "installCount": 31940,
+    "ratingAvg": 4.8,
+    "ratingCount": 2,
+    "reviews": [
+      {
+        "id": "rev-3",
+        "author": "Tariq Hasan",
+        "rating": 5,
+        "comment": "The Lift/Gamma/Gain wheels feel remarkably accurate on AMOLED screens.",
+        "createdAt": "2026-11-19T18:45:00.000Z"
+      }
+    ],
+    "featured": false,
+    "publishedAt": "2026-09-22T08:00:00.000Z",
+    "updatedAt": "2026-12-01T16:00:00.000Z"
+  },
+  {
+    "id": "pulsetrack-run",
+    "name": "PulseTrack",
+    "packageName": "fit.pulsetrack.android",
+    "category": "Health",
+    "summary": "Lightweight heart-rate zone monitor, interval timer, and habit streak log.",
+    "description": "PulseTrack tracks running splits, recovery intervals, and daily hydration goals with minimal battery drain. Built for runners and cyclists who want crisp telemetry without bloated social feeds.",
+    "whatsNew": "Support for Bluetooth LE chest straps and automatic weekly mileage summaries.",
+    "version": "1.8.4",
+    "sizeLabel": "9.4 MB",
+    "iconUrl": "/src/assets/images/icon_pulse_track_1797173585083.jpg",
+    "screenshots": [
+      "/src/assets/images/hero_store_showcase_1797173585258.jpg",
+      "/src/assets/images/screen_app_workspace_1797173585023.jpg"
+    ],
+    "downloadType": "webapp",
+    "apkUrl": "",
+    "webAppUrl": "",
+    "githubRepo": "",
+    "developerName": "Kinetic Audio & Health",
+    "developerHandle": "kinetichealth",
+    "developerAvatar": "",
+    "developerVerified": true,
+    "installCount": 19450,
+    "ratingAvg": 4.7,
+    "ratingCount": 1,
+    "reviews": [
+      {
+        "id": "rev-4",
+        "author": "Sadia Afrin",
+        "rating": 5,
+        "comment": "Cleanest interval timer on Android. No ads, instant start.",
+        "createdAt": "2026-12-08T07:10:00.000Z"
+      }
+    ],
+    "featured": false,
+    "publishedAt": "2026-11-01T12:00:00.000Z",
+    "updatedAt": "2026-12-09T09:15:00.000Z"
+  }
+]
