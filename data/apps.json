@@ -1,5 +1,38 @@
 [
   {
+    "id": "movie-app-84ccff",
+    "name": "movie app",
+    "packageName": "com.movieapp.in",
+    "category": "Media",
+    "summary": "test short description",
+    "description": "test long description",
+    "whatsNew": "Initial release.",
+    "version": "1.0.0",
+    "sizeLabel": "13.8 MB",
+    "iconUrl": "https://raw.githubusercontent.com/myphotoapp/playforge-apps/main/assets/56c254cb-c143-496f-ac2b-5c28a338e19b-loo.jpg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/myphotoapp/playforge-apps/main/assets/107f973d-19aa-4598-8851-d36bd04668b0-Screenshot3.jpg",
+      "https://raw.githubusercontent.com/myphotoapp/playforge-apps/main/assets/9761b792-ad2c-445d-9fa0-918853e34c80-Screenshot4.jpg",
+      "https://raw.githubusercontent.com/myphotoapp/playforge-apps/main/assets/c672107e-fbaf-4909-8ccf-71d8a08b648b-Screenshot5.jpg",
+      "https://raw.githubusercontent.com/myphotoapp/playforge-apps/main/assets/81116fd4-fc74-4efe-8a4a-558d0f55b090-Screenshot6.jpg"
+    ],
+    "downloadType": "apk",
+    "apkUrl": "https://github.com/myphotoapp/playforge-apps/releases/download/playforge-packages/51cf4475-app-release.apk",
+    "webAppUrl": "",
+    "githubRepo": "",
+    "developerName": "myphotoapp",
+    "developerHandle": "myphotoapp",
+    "developerAvatar": "https://avatars.githubusercontent.com/u/364353563?v=4",
+    "developerVerified": true,
+    "installCount": 0,
+    "ratingAvg": 5,
+    "ratingCount": 0,
+    "reviews": [],
+    "featured": false,
+    "publishedAt": "2026-12-13T15:58:45.436Z",
+    "updatedAt": "2026-12-13T15:58:45.436Z"
+  },
+  {
     "id": "zenith-notes",
     "name": "Zenith Notes",
     "packageName": "io.zenithlabs.notes",
